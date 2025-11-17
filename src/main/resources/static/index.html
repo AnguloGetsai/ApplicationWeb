@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stely.css">
+    <title>Document</title>
+</head>
+<body class="body">
+
+    <header class="header">
+        <h1>Spring boot</h1>
+    </header>
+    <main class="main">
+        <form id="formulario">
+            <fieldset>
+                <h2>Rellenar formulairo completo</h2>
+                <ul>
+                    <li>
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" class="input" required>
+                    </li>
+                    <li>
+                        <label for="apellido">Apellido</label>
+                        <input type="text" id="apellido" class="input" required>
+                    </li>
+
+                    <li>
+                        <label for="telefono">Telefono</label>
+                        <input type="text" id="telefono" class="input" required>
+                    </li>
+
+                    <li>
+                        <label for="sexo">Sexo</label>
+                        <select name="sexo" id="sexo">
+                            <option value="">--Seleciona--</option>
+                            <option value="hombre">Hombre</option>
+                            <option value="mujer">Mujer</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </li>
+
+                    <li>
+                        <label for="direccion">Direccion</label>
+                        <input type="text" id="direccion" class="input" required>
+                    </li>
+
+                    <li>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="input" required>
+                    </li>
+
+                    <li>
+                        <label for="contra">Contra</label>
+                        <input type="password" id="contra" class="input" required>
+                    </li>
+                    <li>
+                        <button type="submit">Enviar</button>
+                    </li>
+                </ul>
+            </fieldset>
+        </form>
+        <h2>Respuesta del servidor</h2>
+        <p id="Respuesta"></p>
+    </main>
+
+<script src="app.js"></script>
+</body>
+</html>
